@@ -1,5 +1,0 @@
-demo\AgentDemoApplication.class
-demo\agent\AgentContext.class
-demo\agent\SimpleAgent.class
-demo\tool\CalculatorTool.class
-demo\llm\LlmClient.class
