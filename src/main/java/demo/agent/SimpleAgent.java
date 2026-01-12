@@ -15,12 +15,13 @@ public class SimpleAgent {
 
     public String run(String goal) {
 
-        String prompt = String.format(
-            "You are an AI agent.\n" +
-            "Decide if calculation is needed.\n" +
-            "If yes, reply: ACTION:CALC(expression)\n" +
-            "Otherwise reply: FINAL:answer\n" +
-            "Question: %s", goal
+        String prompt = (
+                """
+                You are an AI agent.
+                Decide if calculation is needed.
+                If yes, reply: ACTION:CALC(expression)
+                Otherwise reply: FINAL:answer
+                Question: %s""").formatted(goal
         );
 
         String response = llm.think(prompt);
